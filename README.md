@@ -1,2 +1,2 @@
-# Exerc-cios-python
+# Exercicios-python
 apenas exercícios.
